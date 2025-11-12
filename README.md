@@ -210,15 +210,6 @@ StringBuffer command = new StringBuffer("DELETE FROM  Students WHERE gpa = 3.3")
 ![Screenshot (132)](https://github.com/YehiaFarghaly/Database-Engine/assets/87043730/8e0f36a0-60af-4b21-978b-7eebc5cc725f)
 </details>
 
-##  License
-[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
 
-
-## Authors
-- [Yehia Mohamed](https://github.com/YehiaFarghaly)
-- [Malek Mohamed](https://github.com/malekelkssas)
-- [Mohamed Khaled](https://github.com/Mohamed-Khaled308)
-- [Abdelrahman Elmeky](https://github.com/Aelmeky)
-- [Abdulrahman Fahmy](https://github.com/abdulrhman500)
 
